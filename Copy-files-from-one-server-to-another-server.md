@@ -1,0 +1,3 @@
+To transfer files from currently logged in server to another server, click on the dropdown from right panel, and select "New tab". A new dialog will appear, select SFTP server from the dropdown, and click OK. On the next dialog add the connection details for the target server and click "Connect". If the connection is successful, you can drag drop files between Left and Right panel, which will transfer files from first server to the other server and vise versa. 
+
+<img src="https://github.com/subhra74/snowflake-screenshots/raw/master/file-browser/3.png" width="500">
