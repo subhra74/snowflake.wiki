@@ -1,0 +1,3 @@
+To enable key based authentication from local system or other remote servers, public key of that system has to be added to the authorized_keys file in $HOME/.ssh folder of remote server. That can be performed from GUI. Please go to SSH keys, and add the public key under "Authorized keys" section in "Server" tab.
+
+<img src="https://github.com/subhra74/snowflake-screenshots/raw/master/ssh-keys/28.PNG" width="500">
